@@ -1,0 +1,10 @@
+{
+  "name": "typing-practice",
+  "version": "1.0.0",
+  "description": "Premium typing practice web application",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

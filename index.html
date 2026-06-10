@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Typing - Premium Typing Practice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- MOBILE BLOCKER OVERLAY -->
+    <div id="mobile-blocker" class="mobile-blocker-overlay hidden">
+        <div class="blocker-card">
+            <h2>Desktop/Laptop Only</h2>
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--text-wrong)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px; display: inline-block;"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            <p>This premium typing practice arena requires a physical keyboard and is designed exclusively for Desktop and Laptop computers.</p>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">Please open this link on your computer/laptop to practice.</p>
+        </div>
+    </div>
+
+    <!-- PASSWORD GATE OVERLAY -->
+    <div id="password-gate" class="password-overlay hidden">
+        <div class="password-card">
+            <h2>Antigravity Typing Premium</h2>
+            <p class="subtitle">Lock in your Haryana Court typing speed with legal passages, live weakness analysis, and official evaluation.</p>
+            
+            <div class="password-tabs">
+                <button class="tab-btn active" id="tab-unlock">Unlock Arena</button>
+                <button class="tab-btn" id="tab-purchase">Get Access Key</button>
+            </div>
+            
+            <!-- UNLOCK PANEL -->
+            <div id="panel-unlock" class="auth-panel">
+                <div class="input-field-group">
+                    <input type="text" id="auth-identifier" placeholder="Email or Mobile Number" autocomplete="off" style="width: 100%; box-sizing: border-box; text-align: center;">
+                </div>
+                <div class="input-field-group" style="margin-top: 12px;">
+                    <input type="text" id="auth-key" placeholder="Enter 5-Digit Access Key" autocomplete="off" maxlength="5" style="width: 100%; box-sizing: border-box; text-align: center;">
+                </div>
+                <button id="password-btn" style="margin-top: 18px; width: 100%;">Unlock Premium Arena</button>
+                <p class="password-error hidden" id="password-error">Invalid Access Key for this identifier.</p>
+                
+                <div class="demo-section">
+                    <div class="divider"><span>OR</span></div>
+                    <button id="btn-free-demo" class="demo-btn">Try Free Demo (2 Left)</button>
+                </div>
+            </div>
+            
+            <!-- PURCHASE PANEL -->
+            <div id="panel-purchase" class="auth-panel hidden">
+                <p class="purchase-instruction">Scan this UPI QR code using any UPI app (GPay, PhonePe, Paytm) to pay <strong>₹99</strong> for lifetime access:</p>
+                
+                <div class="qr-container">
+                    <img id="upi-qr" src="" alt="UPI Payment QR Code">
+                    <div class="upi-id-label">UPI ID: <span>saini22ashish-1@oksbi</span></div>
+                </div>
+                
+                <p class="purchase-instruction-footer">After paying, send the screenshot along with your Registered Email/Mobile to get your Access Key:</p>
+                
+                <div class="contact-links">
+                    <a href="https://wa.me/917988917294?text=Hi%20Vikas%2C%20I%20have%20paid%20%E2%82%B999%20for%20the%20Haryana%20Court%20Typing%20Practice%20app.%20Please%20generate%20my%20key.%20My%20details%20are%3A" target="_blank" class="contact-btn whatsapp-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 5px;"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.446L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.637-1.023-5.122-2.89-6.99S14.64 1.157 12.008 1.157c-5.444 0-9.87 4.426-9.875 9.873-.001 1.765.463 3.49 1.344 5.02L2.525 21.05l4.122-1.896zm12.01-6.177c-.297-.15-1.758-.868-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.568-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        WhatsApp Vikas (+91 7988917294)
+                    </a>
+                    <a href="https://t.me/+917988917294" target="_blank" class="contact-btn telegram-btn" style="margin-top: 8px;">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 5px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.24-5.54 3.65-.52.36-.99.53-1.41.52-.46-.01-1.35-.26-2.01-.48-.81-.27-1.46-.42-1.4-.89.03-.25.38-.51 1.07-.78 4.2-1.83 7.01-3.05 8.43-3.65 4.01-1.69 4.84-1.98 5.39-1.99.12 0 .38.03.55.17.14.12.18.28.2.45-.02.07-.02.14-.02.21z"/></svg>
+                        Telegram Vikas (+91 7988917294)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <div class="logo-section">
+                <div class="logo-icon">▲</div>
+                <div>
+                    <h1>Antigravity Typing</h1>
+                    <div class="sub-tagline">elevate your typing flow</div>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <div class="group-label" id="header-best-wpm-label">Best WPM</div>
+                <div class="pill-selector">
+                    <span id="header-best-wpm" class="pill-btn" style="cursor: default; color: var(--accent-teal); font-weight: bold;">0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONFIGURATION PANEL -->
+        <section class="glass-card config-bar" id="config-bar">
+            <!-- Test Mode -->
+            <div class="control-group">
+                <span class="group-label">Mode</span>
+                <div class="pill-selector" id="mode-selector">
+                    <button class="pill-btn active" data-mode="time">Time</button>
+                    <button class="pill-btn" data-mode="words">Words</button>
+                    <button class="pill-btn" data-mode="haryana" data-tooltip="Haryana Court Exam Mode (Backspace Disabled)">Haryana Court</button>
+                    <button class="pill-btn" data-mode="custom">Custom</button>
+                </div>
+            </div>
+
+            <!-- Mode Duration/Count Sub-selector -->
+            <div class="control-group" id="sub-mode-container">
+                <span class="group-label" id="sub-mode-label">Duration</span>
+                <div class="pill-selector" id="sub-mode-selector">
+                    <button class="pill-btn active" data-val="300">5 Min</button>
+                    <button class="pill-btn" data-val="600">10 Min</button>
+                    <button class="pill-btn" data-val="900">15 Min</button>
+                </div>
+            </div>
+
+            <!-- Text Category -->
+            <div class="control-group">
+                <span class="group-label">Category</span>
+                <div class="pill-selector" id="category-selector">
+                    <button class="pill-btn active" data-cat="english">English</button>
+                    <button class="pill-btn" data-cat="tech">Tech Terms</button>
+                    <button class="pill-btn" data-cat="code">JavaScript</button>
+                </div>
+            </div>
+
+            <!-- Cherry MX Sound Controls -->
+            <div class="control-group">
+                <span class="group-label">Switches</span>
+                <div class="pill-selector" id="switch-selector" style="margin-right: 0.5rem;">
+                    <button class="pill-btn active" data-switch="blue" data-tooltip="Cherry MX Blue (Clicky)">Blue</button>
+                    <button class="pill-btn" data-switch="brown" data-tooltip="Cherry MX Brown (Tactile)">Brown</button>
+                    <button class="pill-btn" data-switch="red" data-tooltip="Cherry MX Red (Linear)">Red</button>
+                </div>
+                
+                <div class="volume-control">
+                    <button id="mute-btn" class="pill-btn" style="padding: 6px; display: flex; align-items: center; justify-content: center;" data-tooltip="Mute Sound">
+                        <svg id="volume-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+                    </button>
+                    <input type="range" id="volume-slider" class="volume-slider" min="0" max="1" step="0.1" value="0.5" data-tooltip="Volume">
+                </div>
+            </div>
+        </section>
+
+        <!-- TYPING ARENA -->
+        <main class="glass-card arena-card" id="arena-card">
+            <!-- Hidden Input for keyboard events -->
+            <input type="text" class="hidden-input" id="keyboard-receiver" autocomplete="off" autocapitalize="off" spellcheck="false" ref="input">
+
+            <!-- Focus Warning Overlay -->
+            <div class="arena-overlay" id="focus-overlay">
+                <div class="overlay-text">Click or Press any key to focus & start typing</div>
+                <button class="overlay-btn" id="focus-btn">Focus</button>
+            </div>
+
+            <!-- Words Stream Container -->
+            <div class="words-container" id="words-container">
+                <div class="words-wrapper" id="words-wrapper">
+                    <div class="caret" id="caret"></div>
+                    <!-- Dynamic words will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Live HUD Statistics -->
+            <div class="live-hud">
+                <div class="live-metrics">
+                    <div>Time: <span class="live-val" id="live-timer">05:00</span></div>
+                    <div>WPM: <span class="live-val" id="live-wpm">0</span></div>
+                    <div>Accuracy: <span class="live-val" id="live-acc">100</span>%</div>
+                </div>
+                <div id="hud-instructions" style="font-size: 0.8rem; color: var(--text-muted);">
+                    Press <kbd style="background: rgba(255,255,255,0.08); padding: 2px 5px; border-radius: 3px; font-family: var(--font-mono);">Tab</kbd> + <kbd style="background: rgba(255,255,255,0.08); padding: 2px 5px; border-radius: 3px; font-family: var(--font-mono);">Enter</kbd> to restart
+                </div>
+            </div>
+        </main>
+
+        <!-- RESULTS DASHBOARD (Initially Hidden) -->
+        <section class="glass-card results-card hidden" id="results-card">
+            <div class="results-header">
+                <div>
+                    <h2 class="results-title">Test Results</h2>
+                    <div class="results-subtitle" id="res-subtitle" style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.35rem;"></div>
+                </div>
+                <div class="btn-container">
+                    <button class="btn-primary" id="btn-restart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                        Try Again
+                    </button>
+                </div>
+            </div>
+
+            <!-- Metric Box Cards -->
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <span class="metric-label" id="res-wpm-label">WPM</span>
+                    <span class="metric-value" id="res-wpm">0</span>
+                </div>
+                <div class="metric-box">
+                    <span class="metric-label">Accuracy</span>
+                    <span class="metric-value" id="res-acc">0<span class="metric-unit">%</span></span>
+                </div>
+                <div class="metric-box">
+                    <span class="metric-label" id="res-raw-label">Raw WPM</span>
+                    <span class="metric-value" id="res-raw">0</span>
+                </div>
+                <div class="metric-box">
+                    <span class="metric-label" id="res-errors-label">Errors</span>
+                    <span class="metric-value" id="res-errors" style="color: var(--text-wrong); -webkit-text-fill-color: var(--text-wrong);">0</span>
+                </div>
+            </div>
+
+            <!-- Detailed Chart & Weaknesses -->
+            <div class="analytics-section">
+                <!-- SVG Line Chart -->
+                <div class="chart-wrapper">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem; flex-wrap: wrap; gap: 0.5rem;">
+                        <span class="chart-title">WPM over time</span>
+                        <div class="chart-legend" style="display: flex; gap: 1rem; font-size: 0.75rem; color: var(--text-secondary); font-family: var(--font-ui);">
+                            <div style="display: flex; align-items: center; gap: 0.35rem;">
+                                <span style="width: 12px; height: 3px; background: var(--accent-teal); display: inline-block; border-radius: 1px;"></span>
+                                <span id="legend-net-label">WPM</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 0.35rem;">
+                                <span style="width: 12px; height: 3px; border-bottom: 2px dashed rgba(155, 81, 224, 0.85); display: inline-block;"></span>
+                                <span id="legend-gross-label">Raw WPM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="svg-chart-container" id="chart-container">
+                        <!-- Chart SVG will be dynamically generated -->
+                    </div>
+                </div>
+
+                <!-- Weak Key Analyzer -->
+                <div class="weakness-wrapper" style="display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <span class="weakness-title">Weakest Keys</span>
+                        <div class="weak-keys-list" id="weak-keys-list" style="margin-top: 0.5rem;">
+                            <!-- Weak keys injected dynamically -->
+                        </div>
+                    </div>
+                    <button class="btn-secondary" id="btn-practice-weak" style="margin-top: 1rem; width: 100%; font-size: 0.85rem; justify-content: center; gap: 0.35rem; border-color: rgba(0, 242, 254, 0.25);" data-tooltip="Generate practice text for your weak keys">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line></svg>
+                        Practice Weak Keys
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- VISUAL INTERACTIVE KEYBOARD -->
+        <section class="glass-card keyboard-section" id="virtual-keyboard">
+            <!-- Row 1: Numbers & Backspace -->
+            <div class="keyboard-row">
+                <div class="key" id="key-`" data-key="`">`</div>
+                <div class="key" id="key-1" data-key="1">1</div>
+                <div class="key" id="key-2" data-key="2">2</div>
+                <div class="key" id="key-3" data-key="3">3</div>
+                <div class="key" id="key-4" data-key="4">4</div>
+                <div class="key" id="key-5" data-key="5">5</div>
+                <div class="key" id="key-6" data-key="6">6</div>
+                <div class="key" id="key-7" data-key="7">7</div>
+                <div class="key" id="key-8" data-key="8">8</div>
+                <div class="key" id="key-9" data-key="9">9</div>
+                <div class="key" id="key-0" data-key="0">0</div>
+                <div class="key" id="key--" data-key="-">-</div>
+                <div class="key" id="key-=" data-key="=">=</div>
+                <div class="key backspace" id="key-backspace" data-key="backspace">Backspace</div>
+            </div>
+            <!-- Row 2: Tab & Letters Q-P -->
+            <div class="keyboard-row">
+                <div class="key tab" id="key-tab" data-key="tab">Tab</div>
+                <div class="key" id="key-q" data-key="q">Q</div>
+                <div class="key" id="key-w" data-key="w">W</div>
+                <div class="key" id="key-e" data-key="e">E</div>
+                <div class="key" id="key-r" data-key="r">R</div>
+                <div class="key" id="key-t" data-key="t">T</div>
+                <div class="key" id="key-y" data-key="y">Y</div>
+                <div class="key" id="key-u" data-key="u">U</div>
+                <div class="key" id="key-i" data-key="i">I</div> <!-- Note: Let's fix mapping in script -->
+                <div class="key" id="key-o" data-key="o">O</div>
+                <div class="key" id="key-p" data-key="p">P</div>
+                <div class="key" id="key-[" data-key="[">[</div>
+                <div class="key" id="key-]" data-key="]">]</div>
+                <div class="key" id="key-\" data-key="\">\</div>
+            </div>
+            <!-- Row 3: Caps & Letters A-L -->
+            <div class="keyboard-row">
+                <div class="key caps" id="key-capslock" data-key="capslock">Caps</div>
+                <div class="key" id="key-a" data-key="a">A</div>
+                <div class="key" id="key-s" data-key="s">S</div>
+                <div class="key" id="key-d" data-key="d">D</div>
+                <div class="key" id="key-f" data-key="f">F</div>
+                <div class="key" id="key-g" data-key="g">G</div>
+                <div class="key" id="key-h" data-key="h">H</div>
+                <div class="key" id="key-j" data-key="j">J</div>
+                <div class="key" id="key-k" data-key="k">K</div>
+                <div class="key" id="key-l" data-key="l">L</div>
+                <div class="key" id="key-;" data-key=";">;</div>
+                <div class="key" id="key-'" data-key="'">'</div>
+                <div class="key enter" id="key-enter" data-key="enter">Enter</div>
+            </div>
+            <!-- Row 4: Shift & Letters Z-M -->
+            <div class="keyboard-row">
+                <div class="key leftshift" id="key-shift" data-key="shift">Shift</div>
+                <div class="key" id="key-z" data-key="z">Z</div>
+                <div class="key" id="key-x" data-key="x">X</div>
+                <div class="key" id="key-c" data-key="c">C</div>
+                <div class="key" id="key-v" data-key="v">V</div>
+                <div class="key" id="key-b" data-key="b">B</div>
+                <div class="key" id="key-n" data-key="n">N</div>
+                <div class="key" id="key-m" data-key="m">M</div>
+                <div class="key" id="key-," data-key=",">,</div>
+                <div class="key" id="key-." data-key=".">.</div>
+                <div class="key" id="key-/" data-key="/">/</div>
+                <div class="key rightshift" id="key-shift-right" data-key="shift">Shift</div>
+            </div>
+            <!-- Row 5: Spacebar & Modifiers -->
+            <div class="keyboard-row">
+                <div class="key modifier" id="key-control" data-key="control">Ctrl</div>
+                <div class="key modifier" id="key-meta" data-key="meta">Win</div>
+                <div class="key modifier" id="key-alt" data-key="alt">Alt</div>
+                <div class="key space" id="key- " data-key=" ">Space</div>
+                <div class="key modifier" id="key-alt-right" data-key="alt">Alt</div>
+                <div class="key modifier" id="key-fn" data-key="fn">Fn</div>
+                <div class="key modifier" id="key-control-right" data-key="control">Ctrl</div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div>Created for Typing Practice</div>
+            <div class="footer-links">
+                <a href="#" class="footer-link" id="reset-db-link">Reset Stats</a>
+                <span>&middot;</span>
+                <a href="#" class="footer-link" id="theme-toggle-link">Toggle Theme Glow</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- CUSTOM TEXT INPUT MODAL -->
+    <div class="arena-overlay hidden" id="custom-text-modal" style="z-index: 20;">
+        <div class="glass-card" style="width: 90%; max-width: 600px; padding: 2rem; display: flex; flex-direction: column; gap: 1.2rem; border-color: var(--border-color-active);">
+            <h3 style="background: var(--accent-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 1.3rem; font-weight: 700; letter-spacing: -0.5px;">Custom Practice Passage</h3>
+            <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.35rem; margin-top: -0.5rem;">Paste your own legal judgment, court excerpt, or general text below. Once loaded, the words will wrap automatically and standard metrics will track your speed.</p>
+            <textarea id="custom-text-input" placeholder="Type or paste your custom text here..." style="width: 100%; height: 160px; background: rgba(0,0,0,0.3); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1rem; color: var(--text-primary); font-family: var(--font-mono); font-size: 0.95rem; resize: none; outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='var(--accent-teal)'" onblur="this.style.borderColor='var(--border-color)'"></textarea>
+            
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin: 0.25rem 0;">
+                <input type="checkbox" id="custom-backspace-toggle" style="width: 16px; height: 16px; cursor: pointer; accent-color: var(--accent-teal);">
+                <label for="custom-backspace-toggle" style="color: var(--text-secondary); font-size: 0.85rem; cursor: pointer; user-select: none;">Disable Backspace key during test (Haryana Court Rules)</label>
+            </div>
+            
+            <div style="display: flex; gap: 0.75rem; justify-content: flex-end; margin-top: 0.25rem;">
+                <button class="btn-secondary" id="custom-text-cancel">Cancel</button>
+                <button class="btn-primary" id="custom-text-save">Save & Load</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="audio.js"></script>
+    <script src="db.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
